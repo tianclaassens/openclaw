@@ -14,6 +14,15 @@ Quick reference for building the OpenClaw image and publishing it to Docker Hub.
 
 ## 1. Build
 
+```bash
+docker  build \
+   --build-arg OPENCLAW_INSTALL_BROWSER=1 \
+   --build-arg OPENCLAW_INSTALL_BREW_CLI=1 \
+   --build-arg OPENCLAW_INSTALL_DOCKER_CLI=1 \
+ -t tianclaassens/openclaw:whisper_fix_from_main \
+ -f Dockerfile .
+```
+
 Replace `YOUR_DOCKERHUB_USER` with your Docker Hub username (e.g. `tianclaassens`).
 
 ### Default image (gateway + CLI only)
