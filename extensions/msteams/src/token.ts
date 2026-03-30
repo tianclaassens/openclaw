@@ -1,4 +1,4 @@
-import type { MSTeamsConfig } from "openclaw/plugin-sdk/compat";
+import type { MSTeamsConfig } from "../runtime-api.js";
 import {
   hasConfiguredSecretInput,
   normalizeResolvedSecretInputString,
