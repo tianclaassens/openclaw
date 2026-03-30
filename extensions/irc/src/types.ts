@@ -1,4 +1,3 @@
-import type { BaseProbeResult } from "openclaw/plugin-sdk/compat";
 import type {
   BlockStreamingCoalesceConfig,
   DmConfig,
@@ -8,7 +7,8 @@ import type {
   GroupToolPolicyConfig,
   MarkdownConfig,
   OpenClawConfig,
-} from "openclaw/plugin-sdk/compat";
+  BaseProbeResult,
+} from "./runtime-api.js";
 
 export type IrcChannelConfig = {
   requireMention?: boolean;

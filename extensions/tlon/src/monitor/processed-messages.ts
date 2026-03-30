@@ -1,4 +1,4 @@
-import { createDedupeCache } from "openclaw/plugin-sdk/compat";
+import { createDedupeCache } from "../../api.js";
 
 export type ProcessedMessageTracker = {
   mark: (id?: string | null) => boolean;
