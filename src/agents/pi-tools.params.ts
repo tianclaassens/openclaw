@@ -13,20 +13,20 @@ function parameterValidationError(message: string): Error {
 }
 
 export const CLAUDE_PARAM_GROUPS = {
-  read: [{ keys: ["path", "file_path", "filePath", "file"], label: "path alias" }],
+  read: [{ keys: ["path", "file_path", "filePath", "file"], label: "path" }],
   write: [
-    { keys: ["path", "file_path", "filePath", "file"], label: "path alias" },
+    { keys: ["path", "file_path", "filePath", "file"], label: "path" },
     { keys: ["content"], label: "content" },
   ],
   edit: [
-    { keys: ["path", "file_path", "filePath", "file"], label: "path alias" },
+    { keys: ["path", "file_path", "filePath", "file"], label: "path" },
     {
       keys: ["oldText", "old_string", "old_text", "oldString"],
-      label: "oldText alias",
+      label: "oldText",
     },
     {
       keys: ["newText", "new_string", "new_text", "newString"],
-      label: "newText alias",
+      label: "newText",
       allowEmpty: true,
     },
   ],
@@ -123,7 +123,7 @@ function addClaudeParamAliasesToSchema(params: {
     }
     const idx = params.required.indexOf(original);
     if (idx !== -1) {
-      params.required.splice(idx, 1);
+      //params.required.splice(idx, 1);
       changed = true;
     }
   }
