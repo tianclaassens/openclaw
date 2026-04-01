@@ -12,6 +12,8 @@ services:
       TZ: ${OPENCLAW_TZ:-UTC}
       OPENCLAW_BROWSER_CONTROL_BIND: 0.0.0.0
       OPENCLAW_BROWSER_CONTROL_PORT: 18791
+      HA_URL: ${HA_URL:-}
+      HA_TOKEN: ${HA_TOKEN:-}
     volumes:
       - ${OPENCLAW_CONFIG_DIR}:/home/node/.openclaw
       - ${OPENCLAW_WORKSPACE_DIR}:/home/node/.openclaw/workspace
@@ -72,6 +74,8 @@ services:
       TZ: ${OPENCLAW_TZ:-UTC}
       OPENCLAW_BROWSER_CONTROL_BIND: 0.0.0.0
       OPENCLAW_BROWSER_CONTROL_PORT: 18791
+      HA_URL: ${HA_URL:-}
+      HA_TOKEN: ${HA_TOKEN:-}
     volumes:
       - ${OPENCLAW_CONFIG_DIR}:/home/node/.openclaw
       - ${OPENCLAW_WORKSPACE_DIR}:/home/node/.openclaw/workspace
